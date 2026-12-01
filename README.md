@@ -1,5 +1,8 @@
 # صفحة البحث — GitHub Pages
 
+**تم النشر:** https://khalidhafez.github.io/ethics-civil-engineering/
+**المستودع:** https://github.com/Khalidhafez/ethics-civil-engineering
+
 حزمة جاهزة لنشر صفحة بحثك على GitHub Pages، مهيأة لـ **Google** و**Google Scholar**، مع ملف PDF.
 
 ## الملفات
